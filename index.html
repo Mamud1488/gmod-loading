@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Загрузка сервера</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            /* Укажите прямую ссылку на вашу картинку ниже */
+            background: url('ССЫЛКА_НА_ВАШУ_КАРТИНКУ.jpg') no-repeat center center fixed;
+            background-size: cover;
+            background-color: #111;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Укажите прямую ссылку на ваш .ogg или .mp3 файл -->
+    <audio id="bg-music" loop>
+        <source src="ССЫЛКА_НА_МУЗЫКУ.ogg" type="audio/ogg">
+        <source src="ССЫЛКА_НА_МУЗЫКУ.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        window.onload = function() {
+            var audio = document.getElementById("bg-music");
+            audio.volume = 0.2; // Громкость от 0.1 до 1.0 (рекомендуется 0.15 - 0.3)
+            audio.play().catch(function(error) {
+                console.log("Ошибка воспроизведения:", error);
+            });
+        };
+    </script>
+
+</body>
+</html>
