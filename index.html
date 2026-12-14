@@ -10,8 +10,7 @@
             width: 100%;
             height: 100%;
             overflow: hidden;
-            /* Укажите прямую ссылку на вашу картинку ниже */
-            background: url(https://github.com/Mamud1488/gmod-loading/blob/main/karta.jpg) no-repeat center center fixed;
+            background: url('karta.jpg') no-repeat center center fixed;
             background-size: cover;
             background-color: #111;
         }
@@ -19,16 +18,14 @@
 </head>
 <body>
 
-    <!-- Укажите прямую ссылку на ваш .ogg или .mp3 файл -->
     <audio id="bg-music" loop>
-        <source src="https://github.com/Mamud1488/gmod-loading/blob/main/The_Tower.ogg" type="audio/ogg">
-        <source src="ССЫЛКА_НА_МУЗЫКУ.mp3" type="audio/mpeg">
+        <source src="The_Tower.ogg" type="audio/ogg">
     </audio>
 
     <script>
         window.onload = function() {
             var audio = document.getElementById("bg-music");
-            audio.volume = 0.2; // Громкость от 0.1 до 1.0 (рекомендуется 0.15 - 0.3)
+            audio.volume = 0.2;
             audio.play().catch(function(error) {
                 console.log("Ошибка воспроизведения:", error);
             });
